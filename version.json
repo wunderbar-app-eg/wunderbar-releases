@@ -1,14 +1,14 @@
 {
-  "versionCode": 78,
-  "versionName": "5.11.19",
+  "versionCode": 79,
+  "versionName": "5.11.20",
   "minSupportedVersionCode": 0,
-  "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.19/DEUTORA-5.11.19-prerelease.apk",
-  "sha256": "c61a98d8cb94dc60a31e94e26180ca9f5d35d23de0e2437b392d24771db3f872",
-  "sizeBytes": 23987651,
-  "publishedAt": "2026-12-09T21:41:00Z",
+  "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.20/DEUTORA-5.11.20-prerelease.apk",
+  "sha256": "e3d0ec7d232fee8ff13c1d2058dbef196626b18cf9e2eecc63aebf1c1373aa5a",
+  "sizeBytes": 24118156,
+  "publishedAt": "2026-12-09T23:59:00Z",
   "notes": {
-    "ar": "الوضع النهاري في الإعدادات بقى مقروء، والترجمة بقت تيجي لوحدها أول ما تشغّل الفيديو، والبلور بيشتغل من أول مرة.",
-    "en": "Day-mode settings are readable, the transcript now arrives on its own when the video plays, and the blur overlay applies on first enable.",
-    "de": "Die Einstellungen sind im Tagmodus lesbar, das Transkript erscheint beim Abspielen von selbst, und der Weichzeichner wirkt beim ersten Einschalten."
+    "ar": "تصدير الدرس: العربي بقى بيتشكّل صح في العنوان، والهيدر فيه شعار واتساب و@mali8k تحت الاسم في كل صفحة.",
+    "en": "Lesson export: Arabic now shapes correctly in the title, and the header carries the WhatsApp mark and @mali8k under the name on every page.",
+    "de": "Lektions-Export: Arabisch wird im Titel jetzt korrekt geformt, und die Kopfzeile traegt das WhatsApp-Zeichen und @mali8k unter dem Namen auf jeder Seite."
   }
 }
