@@ -1,14 +1,14 @@
 {
-    "versionCode": 80,
-    "versionName": "5.11.21",
-    "minSupportedVersionCode": 0,
-    "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.21/DEUTORA-5.11.21-prerelease.apk",
-    "sha256": "c87a401670d8b8781483af040a9f4de5abba223b0838c8738554de0f29789bc5",
-    "sizeBytes": 24123364,
-    "publishedAt": "2026-12-10T05:30:00Z",
-    "notes": {
-          "ar": "تصدير PDF: العربي بقى بيتشكّل صح في العنوان والهيدر. سطر واتساب بياخد الرقم من حساب اللي بيصدّر، ولو الخانة فاضية مش بيظهر. والترجمة بتجيب النص من صفحة الكابشن لو مفيش كابشن محفوظ.",
-          "en": "PDF export: Arabic now shapes correctly in the title and header. The WhatsApp line takes the number from the exporting account and is hidden when that field is empty. Transcripts fall back to the caption page when no captions are cached.",
-          "de": "PDF-Export: Arabisch wird in Titel und Kopfzeile jetzt korrekt geformt. Die WhatsApp-Zeile nimmt die Nummer aus dem exportierenden Konto und entfaellt, wenn das Feld leer ist. Transkripte kommen aus der Untertitel-Seite, wenn keine Untertitel zwischengespeichert sind."
-    }
+      "versionCode": 81,
+      "versionName": "5.11.22",
+      "minSupportedVersionCode": 0,
+      "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.22/DEUTORA-5.11.22-prerelease.apk",
+      "sha256": "b949d9f2bd70074ab592a49fcf637fb425a2001269f1b299f97b7f789c7aedd9",
+      "sizeBytes": 24124452,
+      "publishedAt": "2026-12-10T16:23:00Z",
+      "notes": {
+              "ar": "شاشة تحدي الـ100 يوم مبقتش تعلّق على لودينج: كل تحميل ليه حد زمني، وآخر نسخة محفوظة من الأيام بتظهر لو النت وقع، ولو التحميل اتأخر بيظهر سبب وزرار «جرّب تاني» بدل السبينر المفتوح، وسحب للتحديث.",
+              "en": "The 100-day challenge no longer hangs on loading: every fetch is time-bounded, the last saved copy of the days shows when the network fails, a slow load ends with a reason and a retry button instead of an endless spinner, and both screens pull to refresh.",
+              "de": "Die 100-Tage-Challenge haengt nicht mehr beim Laden: jede Anfrage hat ein Zeitlimit, die letzte gespeicherte Fassung der Tage erscheint bei Netzproblemen, und ein langsamer Ladevorgang endet mit Grund und Wiederholen-Knopf statt einem endlosen Spinner."
+      }
 }
