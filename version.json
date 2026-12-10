@@ -1,14 +1,14 @@
 {
-      "versionCode": 82,
-      "versionName": "5.11.23",
+      "versionCode": 83,
+      "versionName": "5.11.24",
       "minSupportedVersionCode": 0,
-      "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.23/DEUTORA-5.11.23-prerelease.apk",
-      "sha256": "897cee9c1022faa5c5cb494b9f50d71edc6a36811d47536aa4c1717056ddefe4",
-      "sizeBytes": 24150372,
-      "publishedAt": "2026-12-10T17:00:00Z",
+      "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.24/1-DEUTORA-5.11.24-prerelease.apk",
+      "sha256": "d17f09fe837bbbc5996340eb6570c2966a502abc9c301816cdf7da9d83cae0c9",
+      "sizeBytes": 24150376,
+      "publishedAt": "2026-12-10T17:23:00Z",
       "notes": {
-              "ar": "خانات اليوم: تقدر تضيف جوه اليوم فيديو أو PDF أو صوت أو اختبار أو نص أو لينك، وترتبهم وتخفيهم وتنشرهم من لوحة التحكم. خانة الـPDF بتفتح بنفس عارض المكتبة بكل مميزاته. وصفحة إشعارات الأيام جديدة.",
-              "en": "Day sections: add a video, PDF, audio, quiz, text or link inside any day, then order, hide and publish them from the dashboard. A PDF section opens in the same library viewer with all its features. New day-notifications screen.",
-              "de": "Tagesabschnitte: Video, PDF, Audio, Quiz, Text oder Link in jeden Tag einfuegen und im Dashboard sortieren, verbergen und veroeffentlichen. Ein PDF-Abschnitt oeffnet im gleichen Bibliotheks-Viewer mit allen Funktionen. Neuer Bildschirm fuer Tages-Benachrichtigungen."
+              "ar": "إصلاح التباين: الكارت النشط في الترانسكريبت بقى خلفيته فاتحة بإطار ذهبي في الوضع النهاري، وغامق في الليلي بس، والنص مقروء في الوضعين.",
+              "en": "Contrast fix: the active transcript card now has a light background with the gold border in light mode, stays dark only in dark mode, and its text is readable in both.",
+              "de": "Kontrastkorrektur: Die aktive Transkript-Karte hat im hellen Modus einen hellen Hintergrund mit Goldrahmen, bleibt nur im dunklen Modus dunkel, und der Text ist in beiden lesbar."
       }
 }
