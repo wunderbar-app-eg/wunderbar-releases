@@ -1,14 +1,14 @@
 {
-  "versionCode": 95,
-  "versionName": "5.11.36",
+  "versionCode": 96,
+  "versionName": "5.11.37",
   "minSupportedVersionCode": 94,
-  "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.36/1-1-16-DEUTORA-5.11.36.apk",
-  "sha256": "8b5ab623b3a91af96f2425d2a3b905d744a0ed43dacb1d7502101384ba10ef8d",
-  "sizeBytes": 24263164,
-  "publishedAt": "2026-12-12T06:19:10Z",
+  "apkUrl": "https://github.com/wunderbar-app-eg/wunderbar-releases/releases/download/v5.11.37/1-1-17-DEUTORA-5.11.37.apk",
+  "sha256": "c1a4aeef416159ad4034c5bc56c60e7c1acc7d6cf0318d80e310fa2aab8fceb6",
+  "sizeBytes": 24264392,
+  "publishedAt": "2026-12-12T12:59:00Z",
   "notes": {
-    "ar": "تحديث أمان: جلسة الدخول بقت متخزنة في مكان مشفّر على الجهاز، والتطبيق بيتأكد إن النسخة متوقعة من نفس مفتاح التوقيع، وأي اتصال غير مشفّر مقفول. النسخة دي تجريبية ومحتاجة تجربة على الموبايل.",
-    "en": "Security update: the login session now lives in encrypted device storage, the app verifies it is signed with the expected key, and unencrypted traffic is blocked. This is a test build and needs a device pass.",
-    "de": "Sicherheitsupdate: Die Anmeldesitzung liegt jetzt im verschlüsselten Gerätespeicher, die App prüft die erwartete Signatur und blockiert unverschlüsselte Verbindungen. Testversion, noch nicht auf Geräten geprüft."
+    "ar": "شيلنا زرار المتابعين من فوق ومن الشريط تحت، وزرار المنشور العائم. النشر شغال من زرار «نشر». المفضلة بقت بتتحفظ فعلاً، والـ PDF بيتنزّل لوحده ويفتح من غير نت، والسكرين شوت مقفول في التطبيق كله.",
+    "en": "Followers button removed from the feed header and the bottom bar, plus the floating compose button; publishing stays on the bottom-bar publish button. Favourites now save, PDFs download on first open and open offline, and screenshots are blocked app-wide.",
+    "de": "Follower-Schaltfläche oben und in der unteren Leiste entfernt, ebenso der schwebende Beitragsknopf; Veröffentlichen bleibt in der unteren Leiste. Favoriten werden jetzt gespeichert, PDFs laden beim ersten Öffnen herunter und öffnen offline, Screenshots sind app-weit blockiert."
   }
 }
